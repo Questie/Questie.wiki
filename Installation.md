@@ -12,8 +12,6 @@ You must extract the zip file, which will result in the main folder, **QuestieDe
 
 and copy all of the sub folders. 
 
-    *(JavaRefractorProject, MapNotes, and Questie. You may ignore the text file and the README.md file.)*
-
 ![Copy Image](http://i.imgur.com/hpim1Zv.png)
 
 Navigate to your World of Warcraft Vanilla client. Inside the main folder is an "Interface" folder. Open this, and then open the subfolder, "Addons". Paste the three other files from earlier into the Addons folder. 
