@@ -1,0 +1,44 @@
+At the core of Questie is it's convoluted database. This page is here to explain how it works, and how to update and maintain it.
+
+
+# Data format
+### **Root reference table (addendum.lua, zone.lua)**
+**_QuestieLevLookup_**
+
+_QuestieLevLookup[questname][descriptiontext] = questhash_
+
+- This table is used to get the quest hash. However, it's used in a slightly nonstandard way. Normally, the quest will directly match [questname][descriptiontext]. However if it doesn't, there is a loop that does string distance calculations to every [descriptiontext] in the [questname] table, finding the closest match.
+
+
+**_QuestieHashMap_**
+
+_QuestieHashMap[questhash] = questmetadata_
+- This is where the quest metadata is stored, it's used to get the name of the NPC that completes a quest and the npc/object/item that starts it. It also stores the data for required(race/class/quests/skill/reputation)
+- Requirements are stored as follows: (integers, each bit represents a value) rr = required races, rc = required classes, rs = required skills, rq = required quest complete
+
+
+**_QuestieZoneLevelMap_**
+
+_QuestieZoneLevelMap[uniquezoneid][level] = table of quest hashes that require 'level' in 'uniquezoneid'_
+- This table is used to get the available quests
+
+
+**_QuestieZones_**
+
+_QuestieZones[mapfilename] = {uniqueid, continent, zone};_
+- This table is mainly used to get the uniqueid for a zone, the value used throughout the rest of the database when referencing coordinates.
+
+
+**_QuestieZoneIDLookup_**
+
+_QuestieZoneIDLookup[uniqueid] = {uniqueid, continent, zone};_
+- This is basically the same as QuestieZones, only with uniqueid as the key.
+
+
+### **Objective tables (monsters.lua, items.lua, objects.lua, events.lua)**
+- The objective tables are used to get the coordinates of objectives, based on the objective text and type. The basic format is type[objectivetext] = table.
+
+
+# Maintainence
+- Coming soon, im lazy
+
