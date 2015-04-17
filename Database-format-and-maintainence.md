@@ -39,7 +39,7 @@ _QuestieZoneIDLookup[uniqueid] = {uniqueid, continent, zone};_
 - The objective tables are used to get the coordinates of objectives, based on the objective text and type. The basic format is type[objectivetext] = table.
 
 **_Coordinate format_**
--The coordinates referenced in these tables are formatted as follows: {unique zone id, x, y, unused}
+- The coordinates referenced in these tables are formatted as follows: {unique zone id, x, y, unused}
 
 # Maintainence
 - Coming soon, im lazy
