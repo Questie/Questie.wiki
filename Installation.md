@@ -1,3 +1,5 @@
+### **This guide is currently very outdated.**
+
 # Installation Instructions
 
 In order to properly set up Questie with your World of Warcraft client, you must ensure you have the following:
