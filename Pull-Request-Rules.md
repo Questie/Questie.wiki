@@ -6,4 +6,5 @@
 * Do not modify any .TOC files. These requests will be rejected.
 * Enhancements (non bug-fix related PRs) must have an "Enhancement" issue created in the tracker first.
 * Language support/translation PRs must have a "Non-English" issue created in the tracker first.
+* You must own, or have permission to use the code you submit to us.
 * You forfeit all rights you have to any code you submit to us.
