@@ -2,8 +2,8 @@
 
  -
  - Extract the archive
- - Copy the "!Questie" folder into your "<WOW FOLDER>/Interface/Addons/" directory
-    * **NOTE:** It should be beside several folders that start with "Blizzard_"
+ - Copy the `!Questie` folder into your `<WOW FOLDER>/Interface/Addons/` directory
+    * **NOTE:** It should be beside several folders that start with `Blizzard_`
  - Log into the game and verify Questie is loaded by going into the addon menu (Bottom left of the screen)
     * **NOTE:** It is recommended that you increase the addon memory limit (top right of the window).
     The default value for vanilla is very low and may cause problems if you use questie with other addons. Setting it to the maximum value of 999MB is safe on most machines. However if that is close to your total available RAM you might want to take a lower value, like 256MB.
@@ -13,9 +13,9 @@
 1. - **Q:** How do I move the QuestieTracker and QuestArrow?
    - **A:** Hold down CTRL + Shift + Hold Left Mouse Button + Drag
 
-2. - **Q:** I get an error: "attempt to index global 'QuestieConfig' (a nil value)
+2. - **Q:** I get an error: `attempt to index global 'QuestieConfig' (a nil value)`
    - **A:** This can be caused by upgrading from an older version of Questie or using it for the first
-	time before a SavedVariables can be properly created. Please use '/questie clearconfig' while in
+	time before a SavedVariables can be properly created. Please use `/questie clearconfig` while in
 	game to clear/reset your config file.
 
 3. - **Q:** I play on a non-English server and Questie isn't working. How come?
@@ -42,7 +42,7 @@
 
 # Questie Slash Commands:
 
-Use "/questie <command>" to show the help menu in game. Possible values for <command> are:
+Use `/questie <command>` to show the help menu in game. Possible values for `<command>` are:
 
   - **arrow**: Toggles the QuestArrow on and off.
   - **corpsearrow**: Toggles the CorpseArrow on and off.
