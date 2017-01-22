@@ -1,6 +1,5 @@
 # Basic installation instructions:
 
- -
  - Extract the archive
  - Copy the `!Questie` folder into your `<WOW FOLDER>/Interface/Addons/` directory
     * **NOTE:** It should be beside several folders that start with `Blizzard_`
