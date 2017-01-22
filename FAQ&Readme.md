@@ -41,7 +41,7 @@
 
 # Questie Slash Commands:
 
-Use `/questie <command>` to show the help menu in game. Possible values for `<command>` are:
+Use `/questie` to show the help menu in game. Possible values for `/questie <command>` are:
 
   - **arrow**: Toggles the QuestArrow on and off.
   - **corpsearrow**: Toggles the CorpseArrow on and off.
