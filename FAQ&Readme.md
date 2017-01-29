@@ -13,7 +13,7 @@
    - **A:** Hold down CTRL + Shift + Hold Left Mouse Button + Drag
 
 2. - **Q:** "My Dead Corpse"? Do you even English, bro?
-   - **A:** > The "My Dead Corpse" is kind of an inside joke from the original Closed Beta for Vanilla WoW days. Back then I was playing Alliance exclusively and the famous Horde guild [Goon Squad] was notorious for trolling Stranglethorn Vale. They would lock up the zone for hours corpse camping any Alliance player. Someone created a toon called MyDeadCorpse and left it dead and never resurrected. It was always there in the zone. A naked Gnome. For some reason, the Horde HATED Gnomes. :) [Ref.](https://github.com/AeroScripts/QuestieDev/issues/359#issuecomment-273827044)
+   - **A:** The "My Dead Corpse" is kind of an inside joke from the original Closed Beta for Vanilla WoW days. Back then I was playing Alliance exclusively and the famous Horde guild [Goon Squad] was notorious for trolling Stranglethorn Vale. They would lock up the zone for hours corpse camping any Alliance player. Someone created a toon called MyDeadCorpse and left it dead and never resurrected. It was always there in the zone. A naked Gnome. For some reason, the Horde HATED Gnomes. :) [Ref.](https://github.com/AeroScripts/QuestieDev/issues/359#issuecomment-273827044)
 
 3. - **Q:** I get an error: `attempt to index global 'QuestieConfig' (a nil value)`
    - **A:** This can be caused by upgrading from an older version of Questie or using it for the first
