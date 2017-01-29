@@ -12,15 +12,18 @@
 1. - **Q:** How do I move the QuestieTracker and QuestArrow?
    - **A:** Hold down CTRL + Shift + Hold Left Mouse Button + Drag
 
-2. - **Q:** I get an error: `attempt to index global 'QuestieConfig' (a nil value)`
+2. - **Q:** "My Dead Corpse"? Do you even English, bro?
+   - **A:** > The "My Dead Corpse" is kind of an inside joke from the original Closed Beta for Vanilla WoW days. Back then I was playing Alliance exclusively and the famous Horde guild [Goon Squad] was notorious for trolling Stranglethorn Vale. They would lock up the zone for hours corpse camping any Alliance player. Someone created a toon called MyDeadCorpse and left it dead and never resurrected. It was always there in the zone. A naked Gnome. For some reason, the Horde HATED Gnomes. :) [Ref.](https://github.com/AeroScripts/QuestieDev/issues/359#issuecomment-273827044)
+
+3. - **Q:** I get an error: `attempt to index global 'QuestieConfig' (a nil value)`
    - **A:** This can be caused by upgrading from an older version of Questie or using it for the first
 	time before a SavedVariables can be properly created. Please use `/questie clearconfig` while in
 	game to clear/reset your config file.
 
-3. - **Q:** I play on a non-English server and Questie isn't working. How come?
+4. - **Q:** I play on a non-English server and Questie isn't working. How come?
    - **A:** Currently, Questie only supports English servers/clients. Language support is currently being worked on but is not yet available.
 
-4. - **Q:** I can't seem to get my quests to appear in the tracker automatically.
+5. - **Q:** I can't seem to get my quests to appear in the tracker automatically.
    - **A:** For those not running EQL3 or some other QuestLog mod. If you prefer the default wow QuestLog and
 	Tracker that's fine but it's very limited. For example, if a quest doesn't have any objectives to
 	"track" then it won't appear in the quest tracker and no Quest Arrow will be available for it.
@@ -33,7 +36,7 @@
 	Questie QuestTracker. If the quest appears then map coordinates are cached and this allows the
 	QuestieArrow to hook into the position and give you an arrow.
 
-5. - **Q:** Why isn't the QuestieArrow appearing?
+6. - **Q:** Why isn't the QuestieArrow appearing?
    - **A:** You have to click on an objective on the Minimap, Worldmap or the quest in the QuestieTracker. If
 	a quest has never been tracked it won't appear until after it has appeared at least once in the
 	QuestieTracker. If you disable the QuestieTracker, the QuestieArrow will not work.
