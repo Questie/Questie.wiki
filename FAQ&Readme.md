@@ -75,8 +75,9 @@ Use `/questie` to show the help menu in game. Possible values for `/questie <com
   - **tooltips**: Toggles on and off the Quest Objective tool tips.
   - **mapnotes**: Toggles all World Map and Mini Map icons on and off. This is the same function as the Questie
     Toggle button on the World Map (which will eventually be removed).
-  - **resizemap**: This command are for those that do NOT run a Worldmap mod such as Metamap or Cartographer.
+  - **resizemap**: This command is for those that do NOT run a Worldmap mod such as Metamap or Cartographer.
     This toggles the Worldmap in either fullscreen or windowed mode.
+  - **cluster**: Toggles quest icon clustering, which combines available/complete quest icons into groups of up to 5.
 
 ## Maintenance commands
   - **settings**: Displayes your current toggles and settings in your default chat window.
