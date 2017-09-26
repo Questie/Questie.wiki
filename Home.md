@@ -7,7 +7,7 @@
 
 **If you find a bug, please report it on the [Issue Page](https://github.com/AeroScripts/QuestieDev/issues). When reporting bugs:**
 
-* Please make sure you have read the [FAQ&Readme](https://github.com/AeroScripts/QuestieDev/wiki/FAQ%26Readme#basic-installation-instructions).
+* Please make sure you have read the [FAQ&Readme](https://github.com/AeroScripts/QuestieDev/wiki/FAQ%26Readme).
 * See if the bug has already been reported, and if so, please add additional information to the open issue if you can.
 * Steps to reproduce the bug, screenshots, or the exact text of an error messages can be helpful for developers.
 * When you create a chat window/tab in the game and call it `questiedebug`, you can see Questies debug messages in it.
