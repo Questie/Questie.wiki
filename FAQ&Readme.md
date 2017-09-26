@@ -1,11 +1,21 @@
 # Basic installation instructions:
 
- - Extract the archive
- - Copy the `!Questie` folder into your `<WOW FOLDER>/Interface/Addons/` directory
-    * **NOTE:** It should be beside several folders that start with `Blizzard_`
- - Log into the game and verify Questie is loaded by going into the addon menu (Bottom left of the screen)
-    * **NOTE:** It is recommended that you increase the addon memory limit (top right of the window).
-    The default value for vanilla is very low and may cause problems if you use questie with other addons. Setting it to the maximum value of 999MB is safe on most machines. However if that is close to your total available RAM you might want to take a lower value, like 256MB.
+In order to properly set up Questie with your World of Warcraft client, you must ensure you have the following:
+
+* A Vanilla (1.12.1) WoW Client.
+* A Questie release.
+  * You can download the latest stable release from [here](https://github.com/AeroScripts/QuestieDev/releases/latest).
+  * If you are interested in testing beta releases, go [here](https://github.com/AeroScripts/QuestieDev/releases) instead.
+
+When you have both ready:
+
+ - Extract the downloaded zip archive.
+ - Copy the `!Questie` directory into your `<WOW PATH>/Interface/Addons/` directory.
+    * It should be beside several folders that start with `Blizzard_`
+ - Start WoW, log into the character selection screen, and verify Questie is enabled by going into the addon menu (Button on the bottom left of the selection screen). If there is no button or Questie is not in the list when the menu is opened, there might have been a mistake when copying Questie to the WoW directory.
+    * **NOTE: It is strongly recommended to remove or increase the addon memory limit (top right of the addon menu window).**
+    The default value for vanilla WoW (1.12.1) is very low and can cause the game to log you out when all addons together use more memory than assigned here, which is very likely to happen when Questie is enabled. **Setting the value to 0 removes the limit and is the recommended setting for most people.** However if the total available RAM is very limited, set to at least 256MB to prevent hard crashes of the WoW client.
+ - When you have made sure the addon is installed and the memory limit is removed, you can log into a character and start using Questie.
 
 # FAQ:
 
