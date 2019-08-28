@@ -1,14 +1,16 @@
+# WARNING
+
+## All the information on this page is for the old Vanilla version of this addon (Questie 3.7.1/WoW 1.12)
+
+## For the Classic version of this addon (Questie 4.x/WoW 1.13) go [here](https://github.com/AeroScripts/QuestieDev/releases/latest)
+
 # Basic installation instructions:
 
 In order to properly set up Questie with your World of Warcraft client, you must ensure you have the following:
 
 * A Vanilla (1.12.1) WoW Client.
 * A Questie release.
-  * You can download the latest stable release from [here](https://github.com/AeroScripts/QuestieDev/releases/latest).
-  * If you are interested in testing beta releases, go [here](https://github.com/AeroScripts/QuestieDev/releases) instead.
-  * If you want to test the current status of development, you can download the repository from the Github page or [this link](https://github.com/AeroScripts/QuestieDev/archive/master.zip).
-    * Note that you have to copy the `!Questie` folder over to WoW, not the whole folder called `QuestieDev-master`.
-    * There might be bugs.
+  * You can download the latest stable release from [here](https://github.com/AeroScripts/QuestieDev/releases/tag/v3.7.1).
 
 When you have both ready:
 
