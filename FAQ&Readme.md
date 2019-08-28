@@ -9,6 +9,7 @@
 In order to properly set up Questie with your World of Warcraft client, you must ensure you have the following:
 
 * A Vanilla (1.12.1) WoW Client.
+  * For Classic (1.13) WoW Client go [here](https://github.com/AeroScripts/QuestieDev/wiki/Installation-Guide).
 * A Questie release.
   * You can download the latest stable release from [here](https://github.com/AeroScripts/QuestieDev/releases/tag/v3.7.1).
 
