@@ -17,7 +17,7 @@ Use any extraction tool you want. In the image below 7-zip was used to extract t
 
 You can find your AddOns folder in: "`World of Warcraft/_classic_/Interface/Addons`"
 
-<img src="https://user-images.githubusercontent.com/33514570/63881891-1473ec00-c9d1-11e9-9521-0133e03124b6.png" alt="Step 2" height="200"/>
+<img src="https://user-images.githubusercontent.com/33514570/63882116-9ebc5000-c9d1-11e9-93ba-0b0f08ac6378.png" alt="Step 2" height="200"/>
 
 ## 4. Restart WoW if you're currently logged in!
 
