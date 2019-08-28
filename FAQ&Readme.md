@@ -2,7 +2,7 @@
 
 ## All the information on this page is for the old Vanilla version of this addon (Questie 3.7.1/WoW 1.12)
 
-## For the Classic version of this addon (Questie 4.x/WoW 1.13) go [here](https://github.com/AeroScripts/QuestieDev/releases/latest)
+## For the Classic version of this addon (Questie 4.x/WoW 1.13) you'll find installation instructions [here](https://github.com/AeroScripts/QuestieDev/wiki/Installation-Guide)
 
 # Basic installation instructions:
 
