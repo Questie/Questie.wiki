@@ -19,6 +19,13 @@ You can find your AddOns folder in: "`World of Warcraft/_classic_/Interface/Addo
 
 <img src="https://user-images.githubusercontent.com/33514570/63882116-9ebc5000-c9d1-11e9-93ba-0b0f08ac6378.png" alt="Step 2" height="200"/>
 
+### Finding the folder where WoW Classic is installed
+
+Open your Battle.net Launcher, go to "World of Warcraft" -> "Options" -> "Show in Explorer"
+
+<img src="https://user-images.githubusercontent.com/33514570/63965529-ab0be000-ca99-11e9-9657-2f057cde933f.png" alt="Battle.net launcher" height="400"/>
+
+
 ### Important
 It should now be "`World of Warcraft/_classic_/Interface/Addons/Questie/`" and in that "Questie" folder should be a lot of files. **Make sure there is no extra folder (e.g. "`/AddOns/Questie/Questie`" is NOT correct)**
 
