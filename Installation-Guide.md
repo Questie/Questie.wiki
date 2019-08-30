@@ -10,6 +10,7 @@ This little guide should help you to get Questie up and running.
 
 Use any extraction tool you want. In the image below 7-zip was used to extract the zip, but Windows can do it on it's own as well.
 
+On a Mac you can simply double click the zip file and you get the Questie folder right next to the zip.
 
 <img src="https://user-images.githubusercontent.com/33514570/63881514-4d5f9100-c9d0-11e9-9c9a-aa5eff9617b9.png" alt="Step 2" height="420"/>
 
