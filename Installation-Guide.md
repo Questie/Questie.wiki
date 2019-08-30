@@ -27,7 +27,7 @@ Open your Battle.net Launcher, go to "World of Warcraft" -> "Options" -> "Show i
 
 
 ### Important
-It should now be "`World of Warcraft/_classic_/Interface/Addons/Questie/`" and in that "Questie" folder should be a lot of files. **Make sure there is no extra folder (e.g. "`/AddOns/Questie/Questie`" is NOT correct)**
+It should now be "`World of Warcraft/_classic_/Interface/Addons/Questie/`" and in that "Questie" folder should be a lot of files. **Make sure there is no extra folder (e.g. "`/AddOns/Questie-v4.0.10/Questie`" is NOT correct)**
 
 ## 4. Restart WoW if you're currently logged in!
 
