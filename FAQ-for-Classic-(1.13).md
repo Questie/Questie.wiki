@@ -24,10 +24,10 @@ Same as 4.
 This is not done by Questie! Addons known doing this are: AAP, Leatrix, Quest Codex.
 
 ## 7. The Questie icons on the map are green
- Have another look at the installation guide. Your folder paths are incorrect.
+Have another look at the installation guide. Your folder paths are incorrect.
 
 ## 8. The map positions of the Questie icons are totally messed up
-This is most likely because of GatherMate2. Disable it and you should be fine.
+This is most likely because of a conflict with another addon. If you use GatherMate2 make sure to update to v4.0.16.
 
 ## 9. I see a message saying "Quest Missing:" and can't get rid of it
 This message comes from the AAP addon. Disable it or pickup the quest to fix it.
