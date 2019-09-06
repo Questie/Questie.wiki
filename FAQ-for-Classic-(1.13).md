@@ -33,7 +33,7 @@ This is most likely because of a conflict with another addon. If you use GatherM
 This message comes from the AAP addon. Disable it or pickup the quest to fix it.
 
 ## 10. Questie shows a quest that I already completed
-Are you sure it is the same quest and not another part of a quest chain? If yes make sure you have the latest Questie release installed (v4.0.13+). If you already have that version installed you can try the following command (**it will reset your journey**):
+Are you sure it is the same quest and not another part of a quest chain? If yes make sure you have the latest Questie release installed (v4.0.13+). If you already have that version installed you can try the following command:
 
 ```
 /run Questie.db.char.complete = {}
@@ -65,7 +65,7 @@ You can always open up the config with: `/questie`
 No. With the changes to the Blizzard API this should never be needed, but it might be included in a future version.
 
 ## 19. I recreated a character with the same name and now the quests are not shown correctly
-This is a known bug. To resolve this run the following commands (**it will reset your journey**):
+This is a known bug. To resolve this run the following commands:
 
 ```
 /run Questie.db.char.complete = {}
