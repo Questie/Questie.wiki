@@ -1,4 +1,4 @@
-# [Home](wiki)
+# [Home](/wiki/)
 # [Installation Guide](wiki/Installation-Guide)
 # FAQ
 # Pull Request Rules
