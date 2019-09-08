@@ -1,4 +1,4 @@
-# FAQ for Classic (1.13)
+*This FAQ is for Classic (1.13)*
 
 **--> IMPORTANT: Always make sure you have the latest version of Questie installed!**
 
