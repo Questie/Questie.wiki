@@ -1,5 +1,5 @@
-# Home
-# Installation Guide
+# [Home](/wiki)
+# [Installation Guide](wiki/Installation-Guide)
 # FAQ
 # Pull Request Rules
 # Archive
