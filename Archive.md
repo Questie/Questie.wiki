@@ -1,5 +1,3 @@
-# Archive
-
 The archive contains outdated wiki pages. They are either not relevant anymore or simply need an overhaul.
 
 ## [FAQ&Readme](wiki/FAQ&Readme)
