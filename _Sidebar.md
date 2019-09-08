@@ -1,7 +1,9 @@
-# [Home](QuestieDev/wiki)
-# [Installation Guide](wiki/Installation-Guide)
-# FAQ
-# Pull Request Rules
-# Archive
-## FAQ&Readme
-## Database format and maintainence
+# Questie Wiki
+## [Home](wiki/Home)
+## [Installation Guide](wiki/Installation-Guide)
+## [FAQ](wiki/FAQ)
+## Contributing
+## Archive
+### [FAQ&Readme](wiki/FAQ&Readme)
+### [Database format and maintainence](wiki/Database-format-and-maintainence)
+### [Pull Request Rules](Pull-Request-Rules)
