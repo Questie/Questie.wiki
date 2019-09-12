@@ -2,7 +2,7 @@ On this page you can find some additional information about the database Questie
 
 # Bitmask values
 
-Questie stores some information as binary values for some (unknown/historical) reason. The following tables translate the values which you can find in the `questDB.lua` for example. Combinations of those bitmasks are calcualted via a disjunction.
+Questie stores some information as binary values for some (unknown/historical) reason. The following tables translate the values which you can find in the `questDB.lua` for example. Combinations of those bitmasks are calcualted via a disjunction (you can use [this JSFiddle](https://jsfiddle.net/o5tu4vn9/2/) for testing combinations).
 
 ## Races
 
