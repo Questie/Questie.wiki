@@ -3,7 +3,7 @@
 
 **Questie** is a World of Warcraft Classic (1.13) and Vanilla (1.12) addon, intended to help players level from 1-60 through questing. It shows available quests and displays the locations where objectives can be completed. An arrow guiding you to these locations can be enabled. *It is a port of the QuestHelper addon from The Burning Crusade.*  
 
-**Looking to install Questie? You can follow our [Installation Guide](https://github.com/AeroScripts/QuestieDev/wiki/FAQ%26Readme#basic-installation-instructions) in the FAQ&Readme.**
+**Looking to install Questie? You can follow our [Installation Guide](https://github.com/AeroScripts/QuestieDev/wiki/FAQ%26Readme#basic-installation-instructions).**
 
 **If you find a bug, please report it on the [Issue Page](https://github.com/AeroScripts/QuestieDev/issues). When reporting bugs:**
 
