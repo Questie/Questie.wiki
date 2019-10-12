@@ -33,41 +33,33 @@ This is most likely because of a conflict with another addon. If you use GatherM
 This message comes from the AAP addon. Disable it or pickup the quest to fix it.
 
 ## 10. Questie shows a quest that I already completed
-Are you sure it is the same quest and not another part of a quest chain? If yes make sure you have the latest Questie release installed (v4.0.13+). If you already have that version installed you can try the following command:
-
-```
-/run Questie.db.char.complete = {}
-/reload
-```
+Are you sure it is the same quest and not another part of a quest chain? If yes make sure you have the latest Questie release installed (v4.0.13+). If you already have that version installed you should open up an issue on Github.
 
 ## 11. Questie doesn't show the quests that are started by dropped items
 We have yet to think about a way how to include those items on the map. The problem is that the map would be absolutely flooded with icons for most quests.
 
-## 12. Questie shows a profession quest for a profession I don't have
-We don't check the professions a player has yet. It will be included in future versions.
-
-## 13. I can't get the arrow showing
+## 12. I can't get the arrow showing
 The arrow has yet to be ported to the Classic version. There was not enough time in the beta for it.
 
-## 14. Questie doesn't add accepted quests automatically to the quest tracker
-The tracker has yet to be ported to the Classic version. There was not enough time in the beta for it.
+## 13. How do I move the quest tracker
+Ctrl + left click
 
-## 15. I can't move the quest tracker
-Have a look at 14.
-
-## 16. The tracker only allows 5 quests to be tracked
-Have a look at 15.
-
-## 17. My minimap button is gone. How do I access the config?
+## 14. My minimap button is gone. How do I access the config?
 You can always open up the config with: `/questie`
 
-## 18. Is it possible to hide a quest manually?
-No. With the changes to the Blizzard API this should never be needed, but it might be included in a future version.
+## 15. Is it possible to hide a quest manually?
+Yes, with v4.0.15+ you can use "shift + leftclick" to hide a quest. But please make sure to report bugged quests so we can fix them. Unhiding is done by searching the quest in the journey (right click the questie icon).
 
-## 19. I recreated a character with the same name and now the quests are not shown correctly
+## 16. I recreated a character with the same name and now the quests are not shown correctly
 This is a known bug. To resolve this run the following commands:
 
 ```
 /run Questie.db.char.complete = {}
 /reload
 ```
+
+## 17. Questie doesn't show up at all!
+Make sure you have only 1 version of Questie installed!
+
+## 18. Why are some exclamation marks blue?
+Those mark repeatable quests.
