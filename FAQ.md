@@ -63,3 +63,12 @@ Make sure you have only 1 version of Questie installed!
 
 ## 18. Why are some exclamation marks blue?
 Those mark repeatable quests.
+
+## 19. There are exclamation marks (!) floating on my screen!
+This is the new DBM HUD feature which helps you to navigate to available quests and quest objectives. You can access the config in the DBM tab of Questie.
+
+## 20. In the config of Questie are options named `enUS-key missing!`
+This happens if you have more than one Questie version. In your addon folder you should have a `Questie` and a `QuestieDev-master` folder. Remove the latter.
+
+## 21. I get an error on startup about `Callbackhandler-1.0.lua:90: unexpected symbol near ...`
+This indicates you are trying to use the Classic (Patch 1.13+) version of Questie on a vanilla (Patch 1.12) server. Have a look at the install guide below and grab v3.7.1 of Questie.
