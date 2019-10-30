@@ -1,10 +1,10 @@
 All Corrections are stored in the [Corrections folder](https://github.com/AeroScripts/QuestieDev/tree/master/Database/Corrections) which contains a file for every kind of correction you can do. The reason why we don't change the database files directly is that those files are generated and corrections in there might be overwritten at a later point.
 
-Below you'll find some more information on to correct specific aspects of the database to submit those changes as [Pull Request](https://github.com/AeroScripts/QuestieDev/pulls).
+Below you'll find some more information on how to correct specific aspects of the database to submit those changes as [Pull Request](https://github.com/AeroScripts/QuestieDev/pulls).
 
 # Quest Corrections
 
-If you want to correct a quest (e.g.fixing the level it required to accept or the NPCs it is started from) you'll add those in the [QuestieQuestFixes.lua](https://github.com/AeroScripts/QuestieDev/blob/master/Database/Corrections/QuestieQuestFixes.lua).
+If you want to correct a quest (e.g. fixing the level it requires to accept or the NPCs it is started from) you have to add those changes to [QuestieQuestFixes.lua](https://github.com/AeroScripts/QuestieDev/blob/master/Database/Corrections/QuestieQuestFixes.lua).
 
 In the `Load` method you find some `table.insert` statements which insert quest IDs that are completely missing in the [questDB.lua](https://github.com/AeroScripts/QuestieDev/blob/master/Database/questDB.lua).
 
