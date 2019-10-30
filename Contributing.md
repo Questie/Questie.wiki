@@ -10,4 +10,10 @@ You can also have a look at the [Debugging](https://github.com/AeroScripts/Quest
 - [Global functions](https://wow.gamepedia.com/Global_functions/Classic) of the WoW API
 - [Events](https://wow.gamepedia.com/Events/Classic) the API can fire
 
+## Development Environment
+
+Basically you can use any (Text-)editor which fits you.
+We recommend the use of [Visual Studio Code](https://code.visualstudio.com/) or [VSCodium](https://github.com/VSCodium/vscodium) together with [this Lua Extension](https://marketplace.visualstudio.com/items?itemName=sumneko.lua).
+
+
 For further guidelines or if you have any questions feel free to contact us on our [Discord](https://discord.gg/phKnHVu).
