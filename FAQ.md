@@ -75,3 +75,6 @@ Have a look at 20. You have more than one version of Questie installed which res
 
 ## 22. I get an error on startup about `Callbackhandler-1.0.lua:90: unexpected symbol near ...`
 This indicates you are trying to use the Classic (Patch 1.13+) version of Questie on a vanilla (Patch 1.12) server. Have a look at the install guide below and grab v3.7.1 of Questie.
+
+## 23. I get an error about "attemt to compare numer with string" when joining a group
+One of your party members updated to Questie v5.1.0 and you didn't. Update to v5.1.0 as well and there won't be an error.
