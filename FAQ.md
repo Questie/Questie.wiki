@@ -73,3 +73,10 @@ This indicates you are trying to use the Classic (Patch 1.13+) version of Questi
 
 ## 22. I get an error about `attemt to compare numer with string` when joining a group
 One of your party members updated to Questie v5.1.0 and you didn't. Update to v5.1.0 as well and there won't be an error.
+
+## 23. I want to unhide all quests I've hidden from the map
+For now you can do this by running the following command:
+
+```/run Questie.db.char.hidden = nil```
+
+and do a `/reload` afterwards.
