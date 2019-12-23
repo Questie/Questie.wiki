@@ -8,7 +8,23 @@
 Follow the [installation guide](https://github.com/AeroScripts/QuestieDev/wiki/Installation-Guide) and make sure to grab the latest release!
 
 ## 2. Questie still doesn't show anything
-Did you restarted the WoW client? If yes, message us in #general on [Discord](https://discord.gg/phKnHVu).
+Did you restarted the WoW client? If yes, you can try to reset the Questie settings by deleting the following files. This **will** delete your Journey as well! If you don't care delete the following files with WoW closed:
+
+```
+World of Warcraft\_classic_\WTF\Account\<yourAccount>\SavedVariables\Questie.lua
+```
+```
+World of Warcraft\_classic_\WTF\Account\<yourAccount>\SavedVariables\Questie.lua.bak
+```
+
+```
+World of Warcraft\_classic_\WTF\Account\<yourAccount>\<yourServer>\<yourCharacter>\SavedVariables\Questie.lua
+```
+```
+World of Warcraft\_classic_\WTF\Account\<yourAccount>\<yourServer>\<yourCharacter>\SavedVariables\Questie.lua.bak
+```
+
+If that doesn't help read the other FAQs and message us in #general on [Discord](https://discord.gg/phKnHVu) if nothing helps.
 
 ## 3. Questie shows icons on the minimap but not the world map
 This is likely because of a conflict with another addon. Make sure you have the latest version installed. If not try to disable all addons except Questie and see if that works. If you find conflicts let us know in #general on [Discord](https://discord.gg/phKnHVu) or create an [issue](https://github.com/AeroScripts/QuestieDev/issues).
