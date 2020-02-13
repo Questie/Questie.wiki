@@ -78,7 +78,7 @@ Those mark repeatable quests.
 ## 18. There are exclamation marks (!) floating on my screen!
 This is the new DBM HUD feature which helps you to navigate to available quests and quest objectives. You can access the config in the DBM tab of Questie.
 
-## 29. In the config of Questie are options named `enUS-key missing!`
+## 19. In the config of Questie are options named `enUS-key missing!`
 This happens if you have more than one Questie version. In your addon folder you should have a `Questie` and a `QuestieDev-master` folder. Remove the latter.
 
 ## 20. I have an error saying something about `Usage: NewAddon([object,] name, [lib, lib, lib, ...]): 'name' - Addon 'Questie' already exists.`
