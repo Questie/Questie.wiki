@@ -47,3 +47,12 @@ The table below shows the reputation values required for each standing you can g
 | Revered        | 21000  | 41999 | 7           |
 | Exalted        | 42000  | 42999 | 8           |
 
+## Quest Tags
+If a quest has the wrong tag. [Available tags](https://wow.gamepedia.com/API_GetQuestTagInfo) for questTagCorrections.
+
+* [0] = "", ``-- default``
+* [1] = "Group",
+* [41] = "PvP",
+* [62] = "Raid",
+* [81] = "Dungeon",
+* [83] = "Legendary",
