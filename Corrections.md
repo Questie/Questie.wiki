@@ -12,17 +12,17 @@ Changes to a quest are structured like this:
 
 ```lua
 [7668] = { -- #1344
-    [QuestieDB.questKeys.name] = "The Darkreaver Menace",
-    [QuestieDB.questKeys.startedBy] = {{13417},nil,nil,},
-    [QuestieDB.questKeys.finishedBy] = {{13417},nil,},
-    [QuestieDB.questKeys.requiredLevel] = 58,
-    [QuestieDB.questKeys.questLevel] = 60,
-    [QuestieDB.questKeys.requiredRaces] = 178,
-    [QuestieDB.questKeys.requiredClasses] = 64,
-    [QuestieDB.questKeys.objectivesText] = {"Bring Darkreaver's Head to Sagorne Creststrider in the Valley of Wisdom, Orgrimmar."},
-    [QuestieDB.questKeys.objectives] = {nil,nil,{{18880,nil},},nil,},
-    [QuestieDB.questKeys.sourceItemId] = 18746,
-    [QuestieDB.questKeys.zoneOrSort] = 1637,
+    [questKeys.name] = "The Darkreaver Menace",
+    [questKeys.startedBy] = {{13417},nil,nil,},
+    [questKeys.finishedBy] = {{13417},nil,},
+    [questKeys.requiredLevel] = 58,
+    [questKeys.questLevel] = 60,
+    [questKeys.requiredRaces] = 178,
+    [questKeys.requiredClasses] = 64,
+    [questKeys.objectivesText] = {"Bring Darkreaver's Head to Sagorne Creststrider in the Valley of Wisdom, Orgrimmar."},
+    [questKeys.objectives] = {nil,nil,{{18880,nil},},nil,},
+    [questKeys.sourceItemId] = 18746,
+    [questKeys.zoneOrSort] = 1637,
 },
 ```
 
