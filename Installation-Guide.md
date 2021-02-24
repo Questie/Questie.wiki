@@ -24,7 +24,7 @@ You can find your AddOns folder in: "`World of Warcraft/_classic_/Interface/Addo
 
 Open your Battle.net Launcher, go to "World of Warcraft" -> "Options" -> "Show in Explorer"
 
-<img src="https://user-images.githubusercontent.com/33514570/63965529-ab0be000-ca99-11e9-9657-2f057cde933f.png" alt="Battle.net launcher" height="400"/>
+<img src="https://user-images.githubusercontent.com/15526476/109024317-e94d8400-76bd-11eb-9940-52824a211a94.png" alt="Battle.net launcher" height="400"/>
 
 
 ### Important
