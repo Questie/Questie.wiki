@@ -32,6 +32,8 @@ If you only want to fix a specific field just use the corresponding key, but mak
 
 It is most likely helpful to check existing corrections to see how to use/fix specific aspects of a quest.
 
+The correction of NPCs, items and objects follow the same format and it should be quite easy to adapt the above.
+
 ## Reputation levels
 
 The table below shows the reputation values required for each standing you can get ingame. And here are some more information about [FactionIDs](https://wow.gamepedia.com/FactionID) and [StandingIDs](https://wow.gamepedia.com/API_TYPE_StandingId).
