@@ -13,7 +13,7 @@ You can also have a look at the [Debugging](https://github.com/AeroScripts/Quest
 ## Development Environment
 
 Basically you can use any (Text-)editor which fits you.
-We recommend the use of [Visual Studio Code](https://code.visualstudio.com/) or [VSCodium](https://github.com/VSCodium/vscodium) together with [this Lua Extension](https://marketplace.visualstudio.com/items?itemName=sumneko.lua).
+We recommend the use of [IntelliJ](https://www.jetbrains.com/idea/download/) + [EmmyLua](https://plugins.jetbrains.com/plugin/9768-emmylua) **or** [Visual Studio Code](https://code.visualstudio.com/)/[VSCodium](https://github.com/VSCodium/vscodium) with [this Lua Extension](https://marketplace.visualstudio.com/items?itemName=sumneko.lua).
 
 
 For further guidelines or if you have any questions feel free to contact us on our [Discord](https://discord.gg/phKnHVu).
