@@ -37,4 +37,4 @@ Questie stores some information as binary values for some (unknown/historical) r
 
 # Database Fields
 
-All the keys of a database are listed on top the corresponding files named like `questKeys`. Those keys explain for what the information of a field is used and of what type a field is.
+All the keys of a database are listed on top the corresponding files named like `questKeys`. Those keys explain what the information of a field is used for and of what type a field is.
