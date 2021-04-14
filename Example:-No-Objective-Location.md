@@ -17,6 +17,7 @@ As with most "no objective locations shown" issues the following pattern is the 
 ```lua
 [9383] = {"An Ambitious Plan",{{17006,},nil,nil,},{{17006,},nil,},61,63,1101,nil,{"Use the Sanctified Crystal against a wounded Uncontrolled Voidwalker and return to Elsaana at the Temple of Telhamat.",},nil,{nil,nil,{{23442,nil},},nil,},23417,nil,nil,nil,nil,nil,3483,nil,nil,nil,nil,nil,128,nil,nil,},
 ```
+<br/>
 
 ### 2. Check the objectives
 
