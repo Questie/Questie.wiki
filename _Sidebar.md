@@ -6,5 +6,6 @@
 ### &nbsp;&nbsp;&nbsp;&nbsp;[Debugging](https://github.com/AeroScripts/QuestieDev/wiki/Debugging)
 ### &nbsp;&nbsp;&nbsp;&nbsp;[Database](https://github.com/AeroScripts/QuestieDev/wiki/Database)
 ### &nbsp;&nbsp;&nbsp;&nbsp;[Corrections](https://github.com/AeroScripts/QuestieDev/wiki/Corrections)
+#### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Example - Wrong objective location](https://github.com/AeroScripts/QuestieDev/wiki/Example-Wrong-Objective-Location)
 #### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Example - No objective location](https://github.com/AeroScripts/QuestieDev/wiki/Example-No-Objective-Location)
 ## [Archive](https://github.com/AeroScripts/QuestieDev/wiki/Archive)
