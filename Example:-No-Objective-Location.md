@@ -16,7 +16,9 @@ As with most "no objective locations shown" issues the following pattern is the 
 [9383] = {"An Ambitious Plan",{{17006,},nil,nil,},{{17006,},nil,},61,63,1101,nil,{"Use the Sanctified Crystal against a wounded Uncontrolled Voidwalker and return to Elsaana at the Temple of Telhamat.",},nil,{nil,nil,{{23442,nil},},nil,},23417,nil,nil,nil,nil,nil,3483,nil,nil,nil,nil,nil,128,nil,nil,},
 ```
 
-### 2. Check the objectives which you can find looking around the center of the entry which contains four entries
+### 2. Check the objectives
+
+The objective is always a table with four entries (`{nil,nil,nil,nil}` if it is empty) and is entry 10 in the quest database.
 
 ```lua
 {nil,nil,{{23442,nil},},nil,}
