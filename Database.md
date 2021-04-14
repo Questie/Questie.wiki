@@ -13,7 +13,7 @@ There are four major databases which contain most of the data Questie requires. 
 For all of these databases there are tables which explain the fields they contain. For example you can find the quest database keys (named `QuestieDB.questKeys`) in the [questDB.lua](https://github.com/Questie/Questie/blob/master/Database/questDB.lua). These keys should also be used when doing [Corrections](https://github.com/Questie/Questie/wiki/Corrections).
 
 
-# Bitmask values
+## Bitmask values
 
 Questie stores some information as binary values. The following tables translate the values which you can find in the [questDB.lua](https://github.com/Questie/Questie/blob/master/Database/questDB.lua) for example. Combinations of those bitmasks are calcualted via a disjunction (you can use [this JSFiddle](https://jsfiddle.net/o5tu4vn9/2/) for testing combinations).
 
