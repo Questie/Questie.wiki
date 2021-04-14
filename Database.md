@@ -50,3 +50,28 @@ You can use the `QuestieDB.raceKeys` to work with these values.
 | Mage     | 128   |
 | Warlock  | 256   |
 | Druid    | 1024  |
+
+## Reputation levels
+
+The table below shows the reputation values required for each standing you can get ingame. And here are some more information about [FactionIDs](https://wow.gamepedia.com/FactionID) and [StandingIDs](https://wow.gamepedia.com/API_TYPE_StandingId).
+
+| Standing Label | Min    | Max   | Standing ID |
+|----------------|--------|-------|-------------|
+| Hated          | -42000 | -6000 | 1           |
+| Hostile        | -5999  | -3000 | 2           |
+| Unfriendly     | -2999  | -1    | 3           |
+| Neutral        | 0      | 2999  | 4           |
+| Friendly       | 3000   | 8999  | 5           |
+| Honored        | 9000   | 20999 | 6           |
+| Revered        | 21000  | 41999 | 7           |
+| Exalted        | 42000  | 42999 | 8           |
+
+## Quest Tags
+If a quest has the wrong tag. [Available tags](https://wow.gamepedia.com/API_GetQuestTagInfo) for questTagCorrections in [QuestieDB.lua](https://github.com/AeroScripts/QuestieDev/blob/master/Database/QuestieDB.lua).
+
+* [0] = "", ``-- default``
+* [1] = "Group",
+* [41] = "PvP",
+* [62] = "Raid",
+* [81] = "Dungeon",
+* [83] = "Legendary",
