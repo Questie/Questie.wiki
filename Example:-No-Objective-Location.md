@@ -17,7 +17,7 @@ As with most "no objective locations shown" issues the following pattern is the 
 ```lua
 [9383] = {"An Ambitious Plan",{{17006,},nil,nil,},{{17006,},nil,},61,63,1101,nil,{"Use the Sanctified Crystal against a wounded Uncontrolled Voidwalker and return to Elsaana at the Temple of Telhamat.",},nil,{nil,nil,{{23442,nil},},nil,},23417,nil,nil,nil,nil,nil,3483,nil,nil,nil,nil,nil,128,nil,nil,},
 ```
-<br/>
+
 
 ### 2. Check the objectives
 
@@ -30,6 +30,7 @@ Since the third entry is filled the objective is of type "item" (check `QuestieD
 
 💡 We now know the quest has an objective listed in our database. Since no locations are shown on the map the item is most likely not linked to an object or an NPC.
 
+
 ### 3. Look at the item data found in `tbcItemDB.lua`
 
 ```lua
@@ -38,6 +39,7 @@ Since the third entry is filled the objective is of type "item" (check `QuestieD
 You can find the drops (npcDrop, objectDrop) towards the end. For this item there is an entry for the objectDrop: `{181574,}`
 
 💡 We now know that the item has an object as source linked
+
 
 ### 4. Check the `tbcObjectDB.lua` for the linked object: 181574
 
@@ -53,6 +55,7 @@ Option 2) has the drawback that it might be misleading that the item can directl
 
 ➡️ Option 2 should be choosen as it shows objectives on the map and also a tooltip on the NPCs + objects
 
+
 ### 5. Fixing the item and add the NPC as drop source of it. We open the `tbcItemFixes.lua` and search for the item: 23442 
 
 In this case we already find an entry for this item ID:
@@ -64,6 +67,7 @@ In this case we already find an entry for this item ID:
 ```
 
 💡 This entry already includes the fix we want to add, which either means the user reporting this issue was using an outdated version or the fix will be included in the next release.
+
 
 ### 6. Check that the NPC has spawns listed (`tbcNpcDB.lua`)
 
