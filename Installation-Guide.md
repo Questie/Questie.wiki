@@ -4,7 +4,7 @@ This little guide should help you to get Questie up and running.
 
 ## 1. Download the [latest release](https://github.com/AeroScripts/QuestieDev/releases/latest)
 
-<img src="https://user-images.githubusercontent.com/33514570/63881490-3f117500-c9d0-11e9-8d37-386f3e17b437.png" alt="Step 1" height="350"/>
+<img src="https://user-images.githubusercontent.com/15526476/118799438-064db980-b89f-11eb-90a3-1ddf1727053f.png" alt="Step 1" height="350"/>
 
 ## 2. Extract the .zip file
 
@@ -16,19 +16,19 @@ On a Mac you can simply double click the zip file and you get the Questie folder
 
 ## 3. Copy the extracted Questie folder to your AddOns folder
 
-You can find your AddOns folder in: "`World of Warcraft/_classic_/Interface/Addons`"
+You can find your AddOns folder in: "`World of Warcraft/_classic_/Interface/AddOns`"
 
 <img src="https://user-images.githubusercontent.com/33514570/63882116-9ebc5000-c9d1-11e9-93ba-0b0f08ac6378.png" alt="Step 2" height="200"/>
 
 ### Finding the folder where WoW Classic is installed
 
-Open your Battle.net Launcher, go to "World of Warcraft" -> "Options" -> "Show in Explorer"
+Open your Battle.net Launcher, go to "**World of Warcraft Classic**" or "**Burning Crusade Classic**" -> "**Options**" -> "**Show in Explorer**" _("**Reveal in Finder**" on macOS)_
 
-<img src="https://user-images.githubusercontent.com/15526476/109024317-e94d8400-76bd-11eb-9940-52824a211a94.png" alt="Battle.net launcher" height="400"/>
+<img src="https://user-images.githubusercontent.com/15526476/118799768-66446000-b89f-11eb-92b2-157943382566.png" alt="Battle.net launcher" height="400"/>
 
 
 ### Important
-It should now be "`World of Warcraft/_classic_/Interface/Addons/Questie/`" and in that "Questie" folder should be a lot of files. **Make sure there is no extra folder (e.g. "`/AddOns/Questie-v4.0.10/Questie`" is NOT correct)**
+It should now be "`World of Warcraft/_classic_/Interface/AddOns/Questie/`" and in that "Questie" folder should be a lot of files. **Make sure there is no extra folder (e.g. "`/AddOns/Questie-v4.0.10/Questie`" is NOT correct)**
 
 ## 4. Restart WoW if you're currently logged in!
 
