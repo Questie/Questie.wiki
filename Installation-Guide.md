@@ -4,7 +4,7 @@ This little guide should help you to get Questie up and running.
 
 ## 1. Download the [latest release](https://github.com/AeroScripts/QuestieDev/releases/latest)
 
-<img src="https://user-images.githubusercontent.com/15526476/118799438-064db980-b89f-11eb-90a3-1ddf1727053f.png" alt="Step 1" height="350"/>
+<a href="https://github.com/AeroScripts/QuestieDev/releases/latest"><img src="https://user-images.githubusercontent.com/15526476/118799438-064db980-b89f-11eb-90a3-1ddf1727053f.png" alt="Step 1" height="350"/></a>
 
 ## 2. Extract the .zip file
 
