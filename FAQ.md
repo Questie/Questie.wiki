@@ -82,7 +82,7 @@ This is the new DBM HUD feature which helps you to navigate to available quests 
 This happens if you have more than one Questie version. In your addon folder you should have a `Questie` and a `QuestieDev-master` folder. Remove the latter.
 
 ## 20. I have an error saying something about `Usage: NewAddon([object,] name, [lib, lib, lib, ...]): 'name' - Addon 'Questie' already exists.`
-Have a look at 20. You have more than one version of Questie installed which results in such an error!
+Have a look at 16. You have more than one version of Questie installed which results in such an error!
 
 ## 21. I get an error on startup about `Callbackhandler-1.0.lua:90: unexpected symbol near ...`
 This indicates you are trying to use the Classic (Patch 1.13+) version of Questie on a vanilla (Patch 1.12) server. Have a look at the install guide below and grab [v3.7.1](https://github.com/AeroScripts/QuestieDev/releases/tag/v3.7.1) of Questie.
