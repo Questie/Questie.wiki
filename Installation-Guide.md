@@ -1,10 +1,10 @@
-# How to install Questie for Classic
+# How to install Questie for TBC Classic / Classic Era 
 
 This little guide should help you to get Questie up and running.
 
-## 1. Download the [latest release](https://github.com/AeroScripts/QuestieDev/releases/latest)
+## 1. Download the [latest release](https://github.com/Questie/Questie/releases/latest)
 
-<a href="https://github.com/AeroScripts/QuestieDev/releases/latest"><img src="https://user-images.githubusercontent.com/15526476/118799438-064db980-b89f-11eb-90a3-1ddf1727053f.png" alt="Step 1" height="350"/></a>
+<a href="https://github.com/Questie/Questie/releases/latest"><img src="https://user-images.githubusercontent.com/15526476/130307193-a6d65938-bf7e-42ba-a498-88f75f1c4270.png" alt="Step 1" height="350"/></a>
 
 ## 2. Extract the .zip file
 
