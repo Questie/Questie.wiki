@@ -31,12 +31,13 @@ Open your Battle.net Launcher, go to "**World of Warcraft Classic**" or "**Burni
 It should now be "`World of Warcraft/_classic_/Interface/AddOns/Questie/`" and in that "Questie" folder should be a lot of files. **Make sure there is no extra folder (e.g. "`/AddOns/Questie-v4.0.10/Questie`" is NOT correct)**
 
 ```diff
-+✔️World of Warcraft\_classic_\Interface\Addons\Questie\Questie.toc 
++ ✔️ World of Warcraft\_classic_\Interface\Addons\Questie\Questie.toc 
 
--❌World of Warcraft\_classic_\Interface\Addons\Questie\Questie\Questie.toc 
+- ❌ World of Warcraft\_classic_\Interface\Addons\Questie\Questie\Questie.toc 
 
--❌World of Warcraft\_classic_\Interface\Addons\Questie-b3\Questie.toc 
+- ❌ World of Warcraft\_classic_\Interface\Addons\Questie-b3\Questie.toc 
 ```
+
 ## 4. Restart WoW if you're currently logged in!
 
 New Addons are only loaded when WoW is completely restarted.
