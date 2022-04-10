@@ -1,3 +1,7 @@
+# WARNING, PAGE IS OBSOLETE
+
+This page is left here for archival purposes, information may or may not be outdated.
+
 # Please follow these rules if you make a pull request!
 
 * We use 4 space tab indentation. Hard spaces, no \t allowed.
