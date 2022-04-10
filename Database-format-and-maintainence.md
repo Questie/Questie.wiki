@@ -1,4 +1,6 @@
-# **This page is very outdated**
+# WARNING, PAGE IS OBSOLETE
+
+This page is left here for archival purposes, information may or may not be outdated.
 
 At the core of Questie is it's convoluted database. This page is here to explain how it works, and how to update and maintain it.
 
