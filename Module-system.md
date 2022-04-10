@@ -41,20 +41,22 @@ The best way to use Questie modules repeatedly is to load the module into the lo
 The `local` is quite important here, so the `QuestieDB` that is created is not in the global namespace, which might lead to all kind of weird side-effects, so please be careful. Doing it like this allows access throughout the whole file (below the import) as well as inside functions:
 
 ```lua
-
+-- always make sure to use local variables for the results when calling QuestieLoader, so the global namespace isn't polluted
 local QuestieDB = QuestieLoader:ImportModule("QuestieDB")
 local ZoneDB = QuestieLoader:ImportModule("ZoneDB")
 
--- your function starts here {
-
-    local npc = QuestieDB:GetNPC(123)
-
--- } another function starts here {
-
-    local zoneMap = ZoneDB:GetZonesWithQuests()
-
--- } even more of your code below, but top level of the file, so use `local`
-
+-- load something from Questie into a local variable that's available in the files namespace
 local zoneMap = ZoneDB:GetZonesWithQuests()
 
+function yourFunction1() {
+    -- load something from Questie into a local variable that's available in the functions namespace
+    local npc = QuestieDB:GetNPC(123)
+    -- use variable from file namespace
+    doSomething(zoneMap)
+}
+
+function yourFunction2() {
+    -- the npc earlier was just made available inside its function, not the whole file, so here we have to create it again
+    local npc = QuestieDB:GetNPC(123)
+}
 ```
