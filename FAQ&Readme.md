@@ -1,4 +1,4 @@
-# WARNING
+# WARNING, OBSOLOTE
 
 ## All the information on this page is for the old Vanilla version of this addon (Questie 3.7.1/WoW 1.12)
 
