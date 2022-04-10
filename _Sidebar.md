@@ -4,6 +4,7 @@
 ## [FAQ](https://github.com/AeroScripts/QuestieDev/wiki/FAQ)
 ## [Contributing](https://github.com/AeroScripts/QuestieDev/wiki/Contributing)
 ### &nbsp;&nbsp;&nbsp;&nbsp;[Debugging](https://github.com/AeroScripts/QuestieDev/wiki/Debugging)
+### &nbsp;&nbsp;&nbsp;&nbsp;[Module system](https://github.com/Questie/Questie/wiki/Module-system)
 ### &nbsp;&nbsp;&nbsp;&nbsp;[Database](https://github.com/AeroScripts/QuestieDev/wiki/Database)
 ### &nbsp;&nbsp;&nbsp;&nbsp;[Corrections](https://github.com/AeroScripts/QuestieDev/wiki/Corrections)
 #### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Example - Breadcrumb quests](https://github.com/Questie/Questie/wiki/Example:-Breadcrumb-quests)
