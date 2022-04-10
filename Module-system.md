@@ -47,11 +47,11 @@ local ZoneDB = QuestieLoader:ImportModule("ZoneDB")
 
 -- your function starts here {
 
-    npc = QuestieDB:GetNPC(123)
+    local npc = QuestieDB:GetNPC(123)
 
 -- } another function starts here {
 
-    zoneMap = ZoneDB:GetZonesWithQuests()
+    local zoneMap = ZoneDB:GetZonesWithQuests()
 
 -- } even more of your code below, but top level of the file, so use `local`
 
