@@ -1,4 +1,4 @@
-# How to install Questie for TBC Classic / Classic Era 
+# How to install Questie for Classic (TBC, Wotlk, Era) 
 
 This little guide should help you to get Questie up and running.
 
