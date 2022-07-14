@@ -1,0 +1,34 @@
+While we have no proper releases for the Wotlk branch yet, you may want to track our [development branch](https://github.com/Questie/Questie/tree/wotlk-support), so here is how you do that.
+
+# Downloading a zip
+
+### Installing
+
+1. Download https://github.com/Questie/Questie/archive/refs/heads/wotlk-support.zip
+2. Extract it and change the folder name to `Questie`
+3. Put the folder into `C:\Program Files (x86)\World of Warcraft_classicbeta\Interface\AddOns`
+
+### Updating
+
+To update just delete Questie and repeat the installation procedure. The version behind the link above changes.
+
+You can track when changes happen by watching [the commit history on Github](https://github.com/Questie/Questie/commits/wotlk-support) or by looking for updates on the `#github-updates` channel on our Discord that start with `[Questie:wotlk-support]`.
+
+# Using git
+
+### Installing
+
+1. Download and install [Git](https://github.com/git-for-windows/git/releases/download/v2.37.1.windows.1/Git-2.37.1-64-bit.exe).
+2. Open the Windows Explorer and navigate to `C:\Program Files (x86)\World of Warcraft_classicbeta\Interface\AddOns`.
+3. Right-click into the white area (not on a file) and select the "Git Bash Here" option.
+4. In the window that opens enter the command `git pull https://github.com/Questie/Questie.git` and confirm by pressing the **Return** key.
+    * You can paste text with right-click and selecting paste, or by pressing **Shift+Insert**.
+    * After pressing **Return** there should be some text scrolling along the screen informing you about the download progress. Wait until you get a line with a prompt ($) again.
+5. Enter `cd Questie` to change into the directory created by the previous command.
+6. Enter `git checkout wotlk-support` to change to the development branch.
+
+### Updating
+
+1. Open the Windows Explorer and navigate to `C:\Program Files (x86)\World of Warcraft_classicbeta\Interface\AddOns\Questie`.
+2. Right-click into the white area (not on a file) and select the "Git Bash Here" option.
+3. Enter `git pull` and confirm by pressing the **Return** key (you will either get a message about nothing changing or a list of changed files).
