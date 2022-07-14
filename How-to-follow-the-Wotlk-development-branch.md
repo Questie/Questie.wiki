@@ -1,4 +1,4 @@
-While we have no proper releases for the Wotlk branch yet, you may want to track our [development branch](https://github.com/Questie/Questie/tree/wotlk-support), so here is how you do that.
+While we have no proper releases for the Wotlk branch yet, you may want to track our [development branch](https://github.com/Questie/Questie/tree/wotlk-support), so here is how you do that. Expect bugs.
 
 # Downloading a zip
 
