@@ -7,6 +7,7 @@ While we have no proper releases for the Wotlk branch yet, you may want to track
 1. Download https://github.com/Questie/Questie/archive/refs/heads/wotlk-support.zip
 2. Extract it and change the folder name to `Questie`
 3. Put the folder into `C:\Program Files (x86)\World of Warcraft\_classic_beta_\Interface\AddOns`
+4. Start WoW and open the addon options from the character selection screen. Enable loading outdated addons.
 
 ### Updating
 
@@ -26,6 +27,7 @@ You can track when changes happen by watching [the commit history on Github](htt
     * After pressing **Return** there should be some text scrolling along the screen informing you about the download progress. Wait until you get a line with a prompt ($) again.
 5. Enter `cd Questie` to change into the directory created by the previous command.
 6. Enter `git checkout wotlk-support` to change to the development branch.
+7. Start WoW and open the addon options from the character selection screen. Enable loading outdated addons.
 
 ### Updating
 
