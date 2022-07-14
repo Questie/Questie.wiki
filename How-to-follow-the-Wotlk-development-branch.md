@@ -34,3 +34,22 @@ You can track when changes happen by watching [the commit history on Github](htt
 1. Open the Windows Explorer and navigate to `C:\Program Files (x86)\World of Warcraft\_classic_beta_\Interface\AddOns\Questie`.
 2. Right-click into the white area (not on a file) and select the "Git Bash Here" option.
 3. Enter `git pull` and confirm by pressing the **Return** key (you will either get a message about nothing changing or a list of changed files).
+
+# Finding the folder where WoW Classic is installed
+
+Open your Battle.net Launcher, go to "**World of Warcraft Classic**", "**Burning Crusade Classic**" or "**Wrath of the Lich King Classic**" -> "**Options**" -> "**Show in Explorer**" _("**Reveal in Finder**" on macOS)_
+
+<img src="https://user-images.githubusercontent.com/15526476/118799768-66446000-b89f-11eb-92b2-157943382566.png" alt="Battle.net launcher" height="400"/>
+
+
+### Important
+It should now be "`World of Warcraft/_classic_beta_/Interface/AddOns/Questie/`" and in that "Questie" folder should be a lot of files. 
+**Make sure there is no extra folder (e.g. "`/AddOns/Questie/Questie`" is NOT correct)**
+
+```diff
++ ✔️ World of Warcraft\_classic_\Interface\AddOns\Questie\Questie.toc 
+
+- ❌ World of Warcraft\_classic_\Interface\AddOns\Questie\Questie\Questie.toc 
+
+- ❌ World of Warcraft\_classic_\Interface\AddOns\Questie-wotlk-support\Questie.toc 
+```
