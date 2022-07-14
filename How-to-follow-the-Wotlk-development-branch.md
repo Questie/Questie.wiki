@@ -1,6 +1,6 @@
 While we have no proper releases for the Wotlk branch yet, you may want to track our [development branch](https://github.com/Questie/Questie/tree/wotlk-support), so here is how you do that. Expect bugs.
 
-# Downloading a zip
+# 1. Downloading a zip
 
 ### Installing
 
@@ -15,7 +15,7 @@ To update just delete Questie and repeat the installation procedure. The version
 
 You can track when changes happen by watching [the commit history on Github](https://github.com/Questie/Questie/commits/wotlk-support) or by looking for updates on the `#github-updates` channel on our Discord that start with `[Questie:wotlk-support]`.
 
-# Using git
+# 2. Using git
 
 ### Installing
 
