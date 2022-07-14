@@ -1,4 +1,6 @@
-# How to install Questie for Classic (TBC, Wotlk, Era) 
+# **Looking to install the Questie WotLK alpha?** You can follow the [guide here](https://github.com/Questie/Questie/wiki/How-to-follow-the-Wotlk-development-branch). Expect bugs. You can report them on Discord or [here on Github](https://github.com/Questie/Questie/issues/new/choose).
+
+# How to install Questie for Classic (TBC, Era)
 
 This little guide should help you to get Questie up and running.
 
