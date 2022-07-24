@@ -22,7 +22,7 @@ You can track when changes happen by watching [the commit history on Github](htt
 1. Download and install [Git](https://github.com/git-for-windows/git/releases/download/v2.37.1.windows.1/Git-2.37.1-64-bit.exe).
 2. Open the Windows Explorer and navigate to `C:\Program Files (x86)\World of Warcraft\_classic_beta_\Interface\AddOns`.
 3. Right-click into the white area (not on a file) and select the "Git Bash Here" option.
-4. In the window that opens enter the command `git pull https://github.com/Questie/Questie.git` and confirm by pressing the **Return** key.
+4. In the window that opens enter the command `git clone https://github.com/Questie/Questie.git` and confirm by pressing the **Return** key.
     * You can paste text with right-click and selecting paste, or by pressing **Shift+Insert**.
     * After pressing **Return** there should be some text scrolling along the screen informing you about the download progress. Wait until you get a line with a prompt ($) again.
 5. Enter `cd Questie` to change into the directory created by the previous command.
