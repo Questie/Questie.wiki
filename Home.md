@@ -4,7 +4,7 @@ Please use the sidebar for a structured overview of the wiki.
 
 **Questie** is a World of Warcraft Classic, and Classic TBC (1.13, 1.14, 2.5) and Vanilla (1.12) addon, intended to help players level from 1-70 through questing.
 
-A Classic Wrath of the Lich King (3.4) [alpha is available](https://github.com/Questie/Questie/wiki/How-to-follow-the-Wotlk-development-branch).
+A Classic Wrath of the Lich King (3.4) [use v7.0.0 or higher](https://github.com/Questie/Questie/releases/latest).
 
 Questie shows available quests and displays the locations where objectives can be completed.
 
