@@ -1,4 +1,6 @@
-While we have no proper releases for the Wotlk branch yet, you may want to track our [development branch](https://github.com/Questie/Questie/tree/wotlk-support), so here is how you do that. Expect bugs.
+This page is out of date and left here to be updated later, please follow the default [Installation Guide](https://github.com/AeroScripts/QuestieDev/wiki/Installation-Guide)
+
+<!-- While we have no proper releases for the Wotlk branch yet, you may want to track our [development branch](https://github.com/Questie/Questie/tree/wotlk-support), so here is how you do that. Expect bugs.
 
 # 1. Downloading a zip
 
@@ -53,3 +55,4 @@ It should now be "`World of Warcraft/_classic_beta_/Interface/AddOns/Questie/`" 
 
 - ❌ World of Warcraft\_classic_beta_\Interface\AddOns\Questie-wotlk-support\Questie.toc 
 ```
+-->
