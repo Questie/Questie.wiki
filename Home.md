@@ -12,7 +12,7 @@ It started as a port of the QuestHelper addon from The Burning Crusade (2.4) to 
 
 **Looking to install the Questie WotLK alpha?** You can follow the [guide here](https://github.com/Questie/Questie/wiki/How-to-follow-the-Wotlk-development-branch). Expect bugs. You can report them on Discord or [here on Github](https://github.com/Questie/Questie/issues/new/choose).
 
-**Looking to install Questie?** You can follow our [Installation Guide](https://github.com/AeroScripts/QuestieDev/wiki/FAQ%26Readme#basic-installation-instructions).
+**Looking to install Questie?** You can follow our [Installation Guide](https://github.com/Questie/Questie/wiki/Installation-Guide).
 
 **Addons that extend Questie's functionality:**
 * An arrow guiding you to these locations can be enabled if the [TomTom-Addon](https://www.curseforge.com/wow/addons/tomtom) is installed.
