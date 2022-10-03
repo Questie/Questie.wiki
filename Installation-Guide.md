@@ -22,7 +22,7 @@ You can find your AddOns folder in: "`World of Warcraft/_classic_/Interface/AddO
 
 ### Finding the folder where WoW Classic is installed
 
-Open your Battle.net Launcher, go to "**World of Warcraft Classic**" or "**Burning Crusade Classic**" -> "**Options**" -> "**Show in Explorer**" _("**Reveal in Finder**" on macOS)_
+Open your Battle.net Launcher, go to "**World of Warcraft Classic**", "**Wrath of the Lich King Classic**" or "**Burning Crusade Classic**" -> "**Options**" -> "**Show in Explorer**" _("**Reveal in Finder**" on macOS)_
 
 <img src="https://user-images.githubusercontent.com/15526476/118799768-66446000-b89f-11eb-92b2-157943382566.png" alt="Battle.net launcher" height="400"/>
 
