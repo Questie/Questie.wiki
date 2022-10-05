@@ -24,7 +24,7 @@ As with most "no objective locations shown" issues the following pattern is the 
 The objective is always a table with five entries (`{nil,nil,nil,nil,nil}` if it is empty) and is entry 10 in the quest database.
 
 ```lua
-{nil,nil,{{23442,nil},},nil,}
+{nil,nil,{{23442,nil},},nil,nil,}
 ```
 Since the third entry is filled the objective is of type "item" (check `QuestieDB.questKeys` for the objective structure)
 
