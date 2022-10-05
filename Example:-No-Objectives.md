@@ -21,7 +21,7 @@ As with most "no objective locations shown" issues the following pattern is the 
 
 ### 2. Check the objectives
 
-The objective is always a table with five entries (`{nil,nil,nil,nil, nil}` if it is empty) and is entry 10 in the quest database.
+The objective is always a table with five entries (`{nil,nil,nil,nil,nil}` if it is empty) and is entry 10 in the quest database.
 
 ```lua
 {nil,nil,{{23442,nil},},nil,}
