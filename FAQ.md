@@ -5,7 +5,7 @@
 **--> IMPORTANT 2: Try to disable all addons except Questie to see if your issue is really caused by Questie!**
 
 ## 1. Questie doesn't show anything on the map/minimap
-Follow the [installation guide](https://github.com/AeroScripts/QuestieDev/wiki/Installation-Guide) and make sure to grab the latest release!
+Follow the [installation guide](https://github.com/Questie/Questie/wiki/Installation-Guide) and make sure to grab the latest release!
 
 ## 2. Questie still doesn't show anything
 Did you restarted the WoW client? If yes, you can try to reset the Questie settings by deleting the following files. This **will** delete your Journey as well! If you don't care delete the following files with WoW closed:
@@ -24,13 +24,13 @@ World of Warcraft\_classic_\WTF\Account\<yourAccount>\<yourServer>\<yourCharacte
 World of Warcraft\_classic_\WTF\Account\<yourAccount>\<yourServer>\<yourCharacter>\SavedVariables\Questie.lua.bak
 ```
 
-If that doesn't help read the other FAQs and message us in #general on [Discord](https://discord.gg/phKnHVu) if nothing helps.
+If that doesn't help read the other FAQs and message us in #general on [Discord](https://discord.gg/stPdSWdUR7) if nothing helps.
 
 ## 3. Questie shows icons on the minimap but not the world map
-This is likely because of a conflict with another addon. Make sure you have the latest version installed. If not try to disable all addons except Questie and see if that works. If you find conflicts let us know in #general on [Discord](https://discord.gg/phKnHVu) or create an [issue](https://github.com/AeroScripts/QuestieDev/issues).
+This is likely because of a conflict with another addon. Make sure you have the latest version installed. If not try to disable all addons except Questie and see if that works. If you find conflicts let us know in #general on [Discord](https://discord.gg/stPdSWdUR7) or create an [issue](https://github.com/Questie/Questie/issues).
 
 ## 4. Questie doesn't show an available quest even though I can accept it
-This is most likely because of some wrong entry in our database. Please open an [issue](https://github.com/AeroScripts/QuestieDev/issues) or let us know in #general on [Discord](https://discord.gg/phKnHVu)!
+This is most likely because of some wrong entry in our database. Please open an [issue](https://github.com/Questie/Questie/issues) or let us know in #general on [Discord](https://discord.gg/stPdSWdUR7)!
 
 ## 5. Questie shows available quests at the wrong position
 Same as 4.
@@ -50,7 +50,7 @@ This message comes from the AAP addon. Disable it or pickup the quest to fix it.
 
 ## 10. Questie shows a quest that I already completed
 Are you sure it is the same quest and not another part of a quest chain? If yes make sure you have the latest Questie release installed (v4.0.13+).
-If you already have that version installed you should open up an [issue](https://github.com/AeroScripts/QuestieDev/issues).
+If you already have that version installed you should open up an [issue](https://github.com/Questie/Questie/issues).
 
 ## 11. Questie doesn't show the quests that are started by dropped items
 We have yet to think about a way how to include those items on the map. The problem is that the map would be absolutely flooded with icons for most quests.
@@ -85,7 +85,7 @@ This happens if you have more than one Questie version. In your addon folder you
 Have a look at 16. You have more than one version of Questie installed which results in such an error!
 
 ## 21. I get an error on startup about `Callbackhandler-1.0.lua:90: unexpected symbol near ...`
-This indicates you are trying to use the Classic (Patch 1.13+) version of Questie on a vanilla (Patch 1.12) server. Have a look at the install guide below and grab [v3.7.1](https://github.com/AeroScripts/QuestieDev/releases/tag/v3.7.1) of Questie.
+This indicates you are trying to use the Classic (Patch 1.13+) version of Questie on a vanilla (Patch 1.12) server. Have a look at the install guide below and grab [v3.7.1](https://github.com/Questie/Questie/releases/tag/v3.7.1) of Questie.
 
 ## 22. I get an error about `attemt to compare numer with string` when joining a group
 One of your party members updated to Questie v5.1.0 and you didn't. Update to v5.1.0 as well and there won't be an error.
