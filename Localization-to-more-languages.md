@@ -1,0 +1,42 @@
+You can create addons with additional languages for Questie.
+
+To do that, create global table `QUESTIE_LOCALES_OVERRIDE` with next fields:
+* QUESTIE_LOCALES_OVERRIDE.locale — your locale's code ('enUS', 'deDE', etc)
+* QUESTIE_LOCALES_OVERRIDE.localeName — your locale's name ('English', 'Deutsch', etc)
+* QUESTIE_LOCALES_OVERRIDE.translations — overrides for Questie's values from [Translation folder](https://github.com/Questie/Questie/tree/master/Localization/Translations).
+* QUESTIE_LOCALES_OVERRIDE.itemLookup — overrides for Questie's itemLookup values from [lookups folder](https://github.com/Questie/Questie/tree/master/Localization/lookups)
+* QUESTIE_LOCALES_OVERRIDE.npcNameLookup — overrides for Questie's npcNameLookup values from [lookups folder](https://github.com/Questie/Questie/tree/master/Localization/lookups)
+* QUESTIE_LOCALES_OVERRIDE.objectLookup — overrides for Questie's objectLookup values from [lookups folder](https://github.com/Questie/Questie/tree/master/Localization/lookups)
+* QUESTIE_LOCALES_OVERRIDE.questLookup — overrides for Questie's questLookup values from [lookups folder](https://github.com/Questie/Questie/tree/master/Localization/lookups)
+
+***
+`QUESTIE_LOCALES_OVERRIDE.translations` should be a dictionary, where key is the original string, and value — your translation.
+
+Example:
+```lua
+QUESTIE_LOCALES_OVERRIDE.translations = {
+  ["Objects"] = "Об'єкти", 
+  ["Objective"] = "Ціль"
+}
+```
+
+`QUESTIE_LOCALES_OVERRIDE.itemLookup`, `QUESTIE_LOCALES_OVERRIDE.npcNameLookup`, `QUESTIE_LOCALES_OVERRIDE.objectLookup` and `QUESTIE_LOCALES_OVERRIDE.questLookup` should be a dictionary, where key is ID, and value — your translation. 
+
+Example:
+```lua
+QUESTIE_LOCALES_OVERRIDE.itemLookup = {
+  [31] = "Alte Löwenstatue",
+  [32] = "Versunkene Truhe"
+}
+QUESTIE_LOCALES_OVERRIDE.npcNameLookup = {
+  [3] = {"Fleischfresser",nil},
+  [54] = {"Corina Steele","Waffenschmiedin"}
+}
+QUESTIE_LOCALES_OVERRIDE.objectLookup = {
+  [31] = "Alte Löwenstatue",
+  [32] = "Versunkene Truhe"
+}
+QUESTIE_LOCALES_OVERRIDE.questLookup = {
+[2] = {"Klaue von Scharfkralle", {"<Quest description text translation>"}, {"<Quest objective text translation>"}},
+}
+```
