@@ -1,4 +1,4 @@
-You can create addons with additional languages for Questie.
+You can create addons with additional languages for Questie. Some Questie strings with quest items or NPCs won't be translated yet, see [PR #5204](https://github.com/Questie/Questie/pull/5204) and [Issue #5199](https://github.com/Questie/Questie/issues/5199)
 
 To do that, create global table `QUESTIE_LOCALES_OVERRIDE` with next fields:
 * QUESTIE_LOCALES_OVERRIDE.locale — your locale's code ('enUS', 'deDE', etc)
