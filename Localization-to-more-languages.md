@@ -40,3 +40,7 @@ QUESTIE_LOCALES_OVERRIDE.questLookup = {
 [2] = {"Klaue von Scharfkralle", {"<Quest description text translation>"}, {"<Quest objective text translation>"}},
 }
 ```
+
+***
+### Available translations:
+[Ukrainian (Classic Era/SoD only)](https://www.curseforge.com/wow/addons/questie-translation-ukrainian)
