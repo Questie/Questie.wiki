@@ -8,7 +8,7 @@
 Follow the [installation guide](https://github.com/Questie/Questie/wiki/Installation-Guide) and make sure to grab the latest release!
 
 ## 2. Questie still doesn't show anything
-Did you restarted the WoW client? If yes, you can try to reset the Questie settings by deleting the following files. This **will** delete your Journey as well! If you don't care delete the following files with WoW closed:
+Have you restarted the WoW client? If yes, you can try to reset the Questie settings by deleting the following files. This **will** delete your Journey as well! If you don't care delete the following files with WoW closed:
 
 ```
 World of Warcraft\_classic_\WTF\Account\<yourAccount>\SavedVariables\Questie.lua
