@@ -3,19 +3,19 @@ On this page you can find some additional information about the database Questie
 
 # Database Fields
 
-There are four major databases which contain most of the data Questie requires. These are:
+There are four major databases (per expansion) which contain most of the data Questie requires. These are:
 
-* Quest database
-* NPC database
-* Object database
-* Item database
+* [Quest database](https://github.com/Questie/Questie/blob/master/Database/Classic/classicQuestDB.lua)
+* [NPC database](https://github.com/Questie/Questie/blob/master/Database/Classic/classicNpcDB.lua)
+* [Object database](https://github.com/Questie/Questie/blob/master/Database/Classic/classicObjectDB.lua)
+* [Item database](https://github.com/Questie/Questie/blob/master/Database/Classic/classicItemDB.lua)
 
-For all of these databases there are tables which explain the fields they contain. For example you can find the quest database keys (named `QuestieDB.questKeys`) in the [questDB.lua](https://github.com/Questie/Questie/blob/master/Database/questDB.lua). These keys should also be used when doing [Corrections](https://github.com/Questie/Questie/wiki/Corrections).
+For all of these databases there are tables with some comments at the top which explain the fields and the data they contain. For example you can find the quest database keys named `QuestieDB.questKeys`. These keys should also be used in the form of e.g. `questKeys.name` when doing [Corrections](https://github.com/Questie/Questie/wiki/Corrections). The keys used are the same across expansions.
 
 
 ## Bitmask values
 
-Questie stores some information as binary values. The following tables translate the values which you can find in the [questDB.lua](https://github.com/Questie/Questie/blob/master/Database/questDB.lua) for example. Combinations of those bitmasks are calcualted via a disjunction (you can use [this JSFiddle](https://jsfiddle.net/o5tu4vn9/2/) for testing combinations).
+Questie stores some information as binary values. These are normal integers where each digit of its binary representation is used to indicate a flag/value/option being turned on or off, depending on the digit being 1 or 0. The following tables translate the values which you can find in the [questDB.lua](https://github.com/Questie/Questie/blob/master/Database/questDB.lua) for example. Combinations of those bitmasks are calcualted via a disjunction (you can use [this JSFiddle](https://jsfiddle.net/o5tu4vn9/2/) for testing combinations).
 
 ## Races
 
