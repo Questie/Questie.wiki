@@ -7,6 +7,7 @@
 ### &nbsp;&nbsp;&nbsp;&nbsp;[Extracting spawn locations from wowhead](https://github.com/Questie/Questie/wiki/Extracting-spawn-locations-from-wowhead)
 ### &nbsp;&nbsp;&nbsp;&nbsp;[Module system](https://github.com/Questie/Questie/wiki/Module-system)
 ### &nbsp;&nbsp;&nbsp;&nbsp;[Database](https://github.com/AeroScripts/QuestieDev/wiki/Database)
+#### &nbsp;&nbsp;&nbsp;&nbsp;[Quest objective types](https://github.com/Questie/Questie/wiki/Quest-objective-types)
 ### &nbsp;&nbsp;&nbsp;&nbsp;[Corrections](https://github.com/AeroScripts/QuestieDev/wiki/Corrections)
 #### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Example - Breadcrumb quests](https://github.com/Questie/Questie/wiki/Example:-Breadcrumb-quests)
 #### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Example - Misplaced objective](https://github.com/Questie/Questie/wiki/Example:-Misplaced-Objective)
