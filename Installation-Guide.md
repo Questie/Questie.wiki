@@ -1,45 +1,69 @@
-# How to install Questie for Classic (TBC, Era, WotLK)
+# How to Install Questie for Classic WoW (TBC, Era, WotLK)
 
-This little guide should help you to get Questie up and running.
+This guide will help you install Questie for World of Warcraft Classic versions, including **The Burning Crusade (TBC)**, **Vanilla Era**, and **Wrath of the Lich King (WotLK)**.
 
-## 1. Download the [latest release](https://github.com/Questie/Questie/releases/latest)
+## Step 1: Download the Latest Release
+
+Download the latest version of Questie from the official [GitHub releases page](https://github.com/Questie/Questie/releases/latest). Click on the **latest release** link to get the `.zip` file.
 
 <a href="https://github.com/Questie/Questie/releases/latest"><img src="https://user-images.githubusercontent.com/15526476/130307193-a6d65938-bf7e-42ba-a498-88f75f1c4270.png" alt="Step 1" height="350"/></a>
 
-## 2. Extract the .zip file
+## Step 2: Extract the .zip File
 
-Use any extraction tool you want. In the image below 7-zip was used to extract the zip, but Windows can do it on it's own as well.
+Once you've downloaded the `.zip` file, you'll need to extract it.
 
-On a Mac you can simply double click the zip file and you get the Questie folder right next to the zip.
+- **Windows**: Right-click the `.zip` file and choose **Extract All...**, or use a tool like [7-Zip](https://www.7-zip.org/) to extract it.
+
+- **macOS**: Simply double-click the `.zip` file to extract it.
 
 <img src="https://user-images.githubusercontent.com/33514570/63881514-4d5f9100-c9d0-11e9-9c9a-aa5eff9617b9.png" alt="Step 2" height="420"/>
 
-## 3. Copy the extracted Questie folder to your AddOns folder
+## Step 3: Copy the Extracted Questie Folder to Your AddOns Directory
 
-You can find your AddOns folder in: "`World of Warcraft/_classic_/Interface/AddOns`"
+Now that you've extracted the Questie folder, you'll need to place it in your WoW Classic AddOns directory.
 
-<img src="https://user-images.githubusercontent.com/33514570/63882116-9ebc5000-c9d1-11e9-93ba-0b0f08ac6378.png" alt="Step 2" height="200"/>
+### Path to AddOns Folder:
+   - **Windows**: `C:\Program Files (x86)\World of Warcraft\_classic_\Interface\AddOns`
+   - **macOS**: `/Applications/World of Warcraft/_classic_/Interface/AddOns`
 
 ### Finding the folder where WoW Classic is installed
 
-Open your Battle.net Launcher, go to "**World of Warcraft Classic**", "**Wrath of the Lich King Classic**" or "**Burning Crusade Classic**" -> "**Options**" -> "**Show in Explorer**" _("**Reveal in Finder**" on macOS)_
+   - Open the Battle.net Launcher.
+   - Select **World of Warcraft Classic**, **Wrath of the Lich King Classic**, or **Burning Crusade Classic**.
+   - Click on **Options** and select **Show in Explorer** (Windows) or **Reveal in Finder** (macOS).
+   - Navigate to the `_classic_` folder.
 
 <img src="https://user-images.githubusercontent.com/15526476/118799768-66446000-b89f-11eb-92b2-157943382566.png" alt="Battle.net launcher" height="400"/>
 
 
+### **Copy the Folder**:
+   - Copy the extracted **Questie** folder into the AddOns directory.
+
 ### Important
-It should now be "`World of Warcraft/_classic_/Interface/AddOns/Questie/`" and in that "Questie" folder should be a lot of files. **Make sure there is no extra folder (e.g. "`/AddOns/Questie-v4.0.10/Questie`" is NOT correct)**
 
-```diff
-+ ✔️ World of Warcraft\_classic_\Interface\Addons\Questie\Questie.toc 
+Ensure that the path is exactly as follows:
 
-- ❌ World of Warcraft\_classic_\Interface\Addons\Questie\Questie\Questie.toc 
-
-- ❌ World of Warcraft\_classic_\Interface\Addons\Questie-b3\Questie.toc 
+```plaintext
+✅ World of Warcraft\_classic_\Interface\Addons\Questie\Questie.toc
 ```
 
-## 4. Restart WoW if you're currently logged in!
+Avoid having an extra folder level like this:
 
-New Addons are only loaded when WoW is completely restarted.
+```plaintext
+❌ World of Warcraft\_classic_\Interface\Addons\Questie\Questie\Questie.toc
+❌ World of Warcraft\_classic_\Interface\Addons\Questie-b3\Questie.toc
+```
 
-## 5. You're done!
+## Step 4: Restart World of Warcraft
+
+If you are logged into World of Warcraft, you must **completely restart the game** to load the new add-on.
+
+## Step 5: Verify the Installation
+
+Launch World of Warcraft Classic, and at the character selection screen, click on the **AddOns** button in the lower-left corner. Ensure Questie is listed and enabled.
+
+## Step 6: Enjoy Questie!
+
+Enjoy enhanced quest tracking and gameplay in World of Warcraft Classic!
+
+If you encounter any issues or have questions, visit the [Questie GitHub page](https://github.com/Questie/Questie) for support and updates.
