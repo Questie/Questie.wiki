@@ -72,6 +72,8 @@ The table below shows the reputation values required for each standing you can g
 | Revered        | 21000  | 41999 | 7           |
 | Exalted        | 42000  | 42999 | 8           |
 
+For example, if a quest is not available after Honored, the database will show a max rep of 21000.
+
 ## Quest Tags
 If a quest has the wrong tag. [Available tags](https://wow.gamepedia.com/API_GetQuestTagInfo) for questTagCorrections in [QuestieDB.lua](https://github.com/AeroScripts/QuestieDev/blob/master/Database/QuestieDB.lua).
 
