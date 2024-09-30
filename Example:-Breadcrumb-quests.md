@@ -48,7 +48,7 @@ For this we open up `tbcQuestFixes` and add the following code:
         },
 ```
 
-This will completely remove and pre quest requirement for the quest [Goods from Silvermoon City (ID: 9130)](https://tbc.wowhead.com/quest=9130/).
+This will completely remove any pre quest requirement for the quest [Goods from Silvermoon City (ID: 9130)](https://tbc.wowhead.com/quest=9130/).
 
 
 ### 4. Mark the breadcrumb quest as optional to the following one
