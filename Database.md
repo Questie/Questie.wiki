@@ -42,6 +42,7 @@ You can use the `QuestieDB.raceKeys` to work with these values.
 | Alliance             | 77 (1101 for TBC)  |
 | Horde                | 178 (690 for TBC)  |
 | All                  | 255 (2047 for TBC) |
+| Worgen               | 2097152            |
 
 ## Classes
 
