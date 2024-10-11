@@ -37,12 +37,17 @@ You can use the `QuestieDB.raceKeys` to work with these values.
 | Tauren               | 32    |
 | Gnome                | 64    |
 | Troll                | 128   |
-| Blood Elf (TBC only) | 512   |
-| Draenei (TBC only)   | 1024  |
-| Alliance             | 77 (1101 for TBC)  |
-| Horde                | 178 (690 for TBC)  |
-| All                  | 255 (2047 for TBC) |
+| Blood Elf | 512   |
+| Draenei   | 1024  |
 | Worgen               | 2097152            |
+| Alliance (Classic)             | 77   |
+| Alliance (TBC/Wrath)             | 1101   |
+| Alliance (Cata)             | 2098253   |
+| Horde (Classic)                | 178  |
+| Horde (TBC/Wrath)                | 690   |
+| Horde (Cata)                | 946  |
+| All                  | 255 (2047 for TBC) |
+
 
 ## Classes
 
@@ -53,6 +58,7 @@ You can use the `QuestieDB.raceKeys` to work with these values.
 | Hunter   | 4     |
 | Rogue    | 8     |
 | Priest   | 16    |
+| Death Knight | 32    |
 | Shaman   | 64    |
 | Mage     | 128   |
 | Warlock  | 256   |
