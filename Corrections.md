@@ -13,9 +13,10 @@ Below you'll find some links to specific examples on how to correct certain aspe
 * Corrections are done in Lua. You should ideally have at least a basic understanding of it or another language, but in the context of corrections the necessary structure is rather self-explanatory and can be gleaned from existing corrections.
 * When adding corrections always make sure to keep the IDs in ascending order so it's easier to find a correction later.
 * It is crucial to select the correct expansion for your correction.
-    * Corrections made in the Classic files are applied to TBC and WotLK as well, but may be overwritten in their files.
-    * Corrections made in the TBC files are applied to WotLK as well, but may be overwritten in its files.
-    * Corrections made in the WotLK files are applied to WotLK only.
+    * Corrections made in the Classic files are also applied to every expansion as well, but may be overwritten in their files.
+    * Corrections made in the TBC files are also applied to WotLK and later expansions as well, but may be overwritten in its files.
+    * Corrections made in the WotLK files are also applied to Cata and later expansions as well, but may be overwritten in its files.
+        * And so on...
     * This may for example mean you should make your correction in the Classic file although you are playing WotLK, because the quest you are correcting is Classic content.
     * When in doubt you can't go wrong with using the file for the expansion you are running.
 * Moreover you should always use the database keys when accessing specific fields of an entry. These keys are defined in the `QuestieDB.questKeys`, `QuestieDB.npcKeys`, `QuestieDB.objectKeys`, `QuestieDB.itemKeys`, and `ZoneDB.zoneIDs` tables on top of the DB files, along with the race and class IDs et cetera listed [on the Database page](https://github.com/Questie/Questie/wiki/Database).
