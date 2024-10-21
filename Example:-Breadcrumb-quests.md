@@ -59,8 +59,9 @@ For this we open up `tbcQuestFixes` again and add the following code:
 
 ```lua
         [9327] = {
-            [questKeys.exclusiveTo] = {9130},
+            [questKeys.nextQuestInChain] = 9130,
         },
 ```
+⚠️ If there are multiple "next quests", then you need to use `questKeys.exclusiveTo` instead of `nextQuestInChain`, because `exclusiveTo` is a table and therefore can hold multiple quests.
 
 💡 Marking a quest as breadcrumb always requires to remove it from the pre quest data of the follow up quest and also mark it as exclusive to the follow up quest.
