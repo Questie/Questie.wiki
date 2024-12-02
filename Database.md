@@ -29,30 +29,35 @@ You can use the `QuestieDB.raceKeys` to work with these values.
 
 | Race                 | Value |
 | ---------------------|:-----:|
+| None                 | 0     |
 | Human                | 1     |
 | Orc                  | 2     |
 | Dwarf                | 4     |
-| Nightelf             | 8     |
+| Night Elf            | 8     |
 | Undead               | 16    |
 | Tauren               | 32    |
 | Gnome                | 64    |
 | Troll                | 128   |
-| Blood Elf | 512   |
-| Draenei   | 1024  |
-| Worgen               | 2097152            |
-| Alliance (Classic)             | 77   |
-| Alliance (TBC/Wrath)             | 1101   |
-| Alliance (Cata)             | 2098253   |
-| Horde (Classic)                | 178  |
-| Horde (TBC/Wrath)                | 690   |
-| Horde (Cata)                | 946  |
+| Goblin               | 256   |
+| Blood Elf            | 512   |
+| Draenei              | 1024  |
+| Worgen               | 2097152 |
+| Alliance (Classic)   | 77    |
+| Alliance (TBC/Wrath) | 1101  |
+| Alliance (Cata)      | 2098253 |
+| Horde (Classic)      | 178   |
+| Horde (TBC/Wrath)    | 690   |
+| Horde (Cata)         | 946   |
 | All                  | 255 (2047 for TBC) |
 
 
 ## Classes
 
+You can use the `QuestieDB.classKeys` to work with these values.
+
 | Class    | Value |
 | ---------|:-----:|
+| None     | 0     |
 | Warrior  | 1     |
 | Paladin  | 2     |
 | Hunter   | 4     |
