@@ -13,4 +13,5 @@
 #### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Example - Misplaced objective](https://github.com/Questie/Questie/wiki/Example:-Misplaced-Objective)
 #### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Example - No objectives](https://github.com/Questie/Questie/wiki/Example:-No-Objectives)
 ### &nbsp;&nbsp;&nbsp;&nbsp;[Localization to more languages](https://github.com/Questie/Questie/wiki/Localization-to-more-languages)
+## [Icons](https://github.com/Questie/Questie/wiki/Icons)
 ## [Archive](https://github.com/AeroScripts/QuestieDev/wiki/Archive)
