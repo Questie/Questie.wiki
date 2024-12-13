@@ -12,6 +12,7 @@ Questie uses many different icons to show quests and their objectives on the map
 | ![green question mark](https://github.com/Questie/Questie/blob/master/Icons/eventquest_complete.png)    | turn in world event quests | [Greatfather Winter is Here!](https://www.wowhead.com/classic/quest=7022/greatfather-winter-is-here) |
 | ![red exclamation mark](https://github.com/Questie/Questie/blob/master/Icons/pvpquest.png)              | accept PvP quests          | [Take Five Bases](https://www.wowhead.com/classic/quest=8122/take-five-bases)                        |
 | ![red question mark](https://github.com/Questie/Questie/blob/master/Icons/pvpquest_complete.png)        | turn in PvP quests         | [Take Five Bases](https://www.wowhead.com/classic/quest=8122/take-five-bases)                        |
+| ![gray exclamation mark](https://github.com/Questie/Questie/blob/master/Icons/available_gray.png)    | unacceptable quests        | All quests with incomplete level requirements (Needs to manually be activated in the settings)       |
 | ![rune](https://github.com/Questie/Questie/blob/master/Icons/sod_rune.png)                           | accept SoD rune quests     | [Spell Research](https://www.wowhead.com/classic/quest=77667/spell-research)                         |
 
 ## Objective Icons
