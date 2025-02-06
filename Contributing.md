@@ -30,6 +30,8 @@ ln -s <source> <target>
 ln -s ~/Dev/Questie /Applications/World\ of\ Warcraft/_classic_/Interface/AddOns/Questie
 ```
 
+⚠️ If you install Questie this way, you need to update it through `git`. If you would reinstall or update it through an addon manager like the CurseForge client, the symlink geets removed and you are back to the latest release.
+
 ### IDE
 
 Basically you can use any (Text-)editor which fits you.
