@@ -7,8 +7,8 @@ You can also have a look at the [Debugging](https://github.com/Questie/Questie/w
 
 ## Useful links
 
-- [Global functions](https://wow.gamepedia.com/Global_functions/Classic) of the WoW API
-- [Events](https://wow.gamepedia.com/Events/Classic) the API can fire
+- [Global functions](https://warcraft.wiki.gg/wiki/World_of_Warcraft_API/Classic) of the WoW API
+- [Events](https://warcraft.wiki.gg/wiki/Events/Classic) the API can fire
 
 ## Development Environment
 
