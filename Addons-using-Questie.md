@@ -2,6 +2,9 @@ Since Questie brings a full database of quests, NPCs, items and objects many oth
 
 - [ALL THE THINGS](https://github.com/ATTWoWAddon/AllTheThings)
   - Reads from the Questie DB
+- [Guidelime](https://github.com/max-ri/Guidelime)
+  - Reads from the Questie DB
+  - Accesses [TrackerUtils](https://github.com/Questie/Questie/blob/master/Modules/Tracker/TrackerUtils.lua)
 - [Plater Nameplates](https://github.com/Tercioo/Plater-Nameplates)
   - Reads the Questie tooltips
 - [RestedXP](https://github.com/RestedXP/RXPGuides)
