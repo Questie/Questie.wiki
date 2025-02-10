@@ -14,5 +14,5 @@
 #### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Example - No objectives](https://github.com/Questie/Questie/wiki/Example:-No-Objectives)
 ### &nbsp;&nbsp;&nbsp;&nbsp;[Localization to more languages](https://github.com/Questie/Questie/wiki/Localization-to-more-languages)
 ## [Icons](https://github.com/Questie/Questie/wiki/Icons)
-## [Addons using Questie](https://github.com/Questie/Questie/wiki/Addons-that-use-Questie)
+## [Addons using Questie](https://github.com/Questie/Questie/wiki/Addons-using-Questie)
 ## [Archive](https://github.com/Questie/Questie/wiki/Archive)
