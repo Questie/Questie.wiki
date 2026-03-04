@@ -20,27 +20,27 @@ QUESTIE_LOCALES_OVERRIDE.translations = {
 }
 ```
 
-`QUESTIE_LOCALES_OVERRIDE.itemLookup`, `QUESTIE_LOCALES_OVERRIDE.npcNameLookup`, `QUESTIE_LOCALES_OVERRIDE.objectLookup` and `QUESTIE_LOCALES_OVERRIDE.questLookup` should be a dictionary, where key is ID, and value — your translation. 
+`QUESTIE_LOCALES_OVERRIDE.itemLookup`, `QUESTIE_LOCALES_OVERRIDE.npcNameLookup`, `QUESTIE_LOCALES_OVERRIDE.objectLookup` and `QUESTIE_LOCALES_OVERRIDE.questLookup` should be a function that returns a dictionary, where key is ID, and value — your translation. 
 
 Example:
 ```lua
-QUESTIE_LOCALES_OVERRIDE.itemLookup = {
+QUESTIE_LOCALES_OVERRIDE.itemLookup = loadstring([[return {
   [31] = "Alte Löwenstatue",
   [32] = "Versunkene Truhe"
-}
-QUESTIE_LOCALES_OVERRIDE.npcNameLookup = {
+}]])
+QUESTIE_LOCALES_OVERRIDE.npcNameLookup = loadstring([[return {
   [3] = {"Fleischfresser",nil},
   [54] = {"Corina Steele","Waffenschmiedin"}
-}
-QUESTIE_LOCALES_OVERRIDE.objectLookup = {
+}]])
+QUESTIE_LOCALES_OVERRIDE.objectLookup = loadstring([[return {
   [31] = "Alte Löwenstatue",
   [32] = "Versunkene Truhe"
-}
-QUESTIE_LOCALES_OVERRIDE.questLookup = {
-[2] = {"Klaue von Scharfkralle", {"<Quest description text translation>"}, {"<Quest objective text translation>"}},
-}
+}]])
+QUESTIE_LOCALES_OVERRIDE.questLookup = loadstring([[return {
+[2] = {"Klaue von Scharfkralle", {"Bringt Senani Donnerherz in der Silberwindzuflucht die Klaue von Scharfkralle."}},
+}]])
 ```
 
 ***
 ### Available translations:
-[Ukrainian (Classic Era/SoD only)](https://www.curseforge.com/wow/addons/questie-translation-ukrainian)
+[Ukrainian (Classic Era/SoD/TBC only)](https://www.curseforge.com/wow/addons/questie-translation-ukrainian)
